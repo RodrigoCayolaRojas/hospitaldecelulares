@@ -1,0 +1,39 @@
+name: hospital_de_celulares
+description: App móvil de gestión técnica de reparaciones de celulares, laptops y PCs.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Estado
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Networking (API REST -> MySQL)
+  dio: ^5.4.3+1
+
+  # Cámara / galería / OCR (Google ML Kit)
+  image_picker: ^1.1.1
+  google_mlkit_text_recognition: ^1.0.3
+
+  # Utilidades
+  intl: ^0.19.0
+  uuid: ^4.4.0
+  webview_flutter: ^4.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.9
+  riverpod_generator: ^2.4.0
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
